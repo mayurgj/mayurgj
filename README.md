@@ -1,80 +1,92 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="src/header-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="src/header.png">
-    <img src="src/header.png" alt="Header banner" width="100%"/>
-  </picture>
-</p>
-
-<br>
+<h1 align="center">Hi 👋, I'm Mayur Jadhav</h1>
+<h3 align="center">A passionate number reader turning raw data into decisions</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="src/profile-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="src/profile.png">
-    <img src="src/profile.png" alt="Mayur Jadhav" width="120" style="border-radius: 50%;"/>
-  </picture>
-</p>
-
-<h1 align="center">Hi, I'm Mayur Jadhav 👋</h1>
-
-<p align="center">
-  <em>Data Scientist & ML Engineer · Turning data into decisions</em>
-</p>
-
-<p align="center">
-  <a href="mailto:mayurgj1978@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://twitter.com/call_me_mayur" target="_blank">
-    <img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"/>
-  </a>
-  <a href="https://github.com/mayurgj" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=mayurgj&label=Profile%20views&color=0e75b6&style=flat" alt="mayurgj" />
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mayurgj" alt="mayurgj" /></a>
 </p>
 
 ---
 
-## About me
+### 🚀 About Me
 
-I'm a **Data Analyst** passionate about extracting meaningful insights from complex datasets and improving business operations. I enjoy working across the data lifecycle — from raw SQL queries to polished, interactive dashboards.
-
-- 🔭 &nbsp;Currently building and sharing data analytics projects publicly
-- 🧠 &nbsp;Interested in business intelligence, statistical modeling, and data storytelling
-- 🛠 &nbsp;Always exploring new tools in the Python and SQL ecosystems
-- 📬 &nbsp;Reach me at [mayurgj1978@gmail.com](mailto:mayurgj1978@gmail.com)
+- 🔭 Currently **vibecoding a Next.js internal tooling & reporting CRM**
+- 🌱 Currently learning **domain-based business analysis**
+- 👯 Looking to collaborate on **[Tally Database Loader](https://github.com/dhananjay1405/tally-database-loader)**
+- 💬 Ask me about **SQL, workflow automation, and data management**
+- 📫 Reach me at **mayurgj1978@gmail.com**
 
 ---
 
-## Tech stack
+### 🛠️ Tech Stack
+
+**Languages & Web**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=py,js,html,css,bootstrap,tailwind,vue,nextjs,vuetify" alt="languages and web" />
+</p>
+
+**Data & Analytics**
+
+<p align="left">
+<a href="https://cloud.google.com/bigquery" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlebigquery/669DF6" alt="bigquery" width="40" height="40"/></a>
+<img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="seaborn" width="40" height="40"/>
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="streamlit" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/>
+<img src="https://cdn.simpleicons.org/chartdotjs/FF6384" alt="chartjs" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit-learn" width="40" height="40"/>
+</p>
+
+**Databases & Backend**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=postgres,supabase,django,flask" alt="databases and backend" />
+</p>
+
+**Automation & Cloud**
+
+<p align="left">
+<a href="https://developers.google.com/apps-script" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googleappsscript/4285F4" alt="google apps script" width="40" height="40"/></a>
+<img src="https://i.postimg.cc/ncLwQ4JW/Google-Studio-Workspace.png" alt="studio-workspace" width="40" height="40"/>
+<img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40"/>
+</p>
+
+**Design Tools**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=blender,photoshop,illustrator" alt="design tools" />
+</p>
+
+**Dev Tools**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github" alt="dev tools" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mayurgj&show_icons=true&locale=en&layout=compact" alt="mayurgj top langs" />
+</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img align="center" src="https://github-readme-stats.vercel.app/api?username=mayurgj&show_icons=true&locale=en" alt="mayurgj stats" />
+</p>
+
+<p>
+<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mayurgj" alt="mayurgj streak" />
 </p>
 
 ---
 
-## GitHub stats
+### 🤝 Connect with Me
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mayurgj&show_icons=true&theme=dark&hide_border=true&count_private=false">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=mayurgj&show_icons=true&theme=default&hide_border=true&count_private=false">
-    <img src="https://github-readme-stats.vercel.app/api?username=mayurgj&show_icons=true&theme=default&hide_border=true&count_private=false" alt="Mayur's GitHub stats" height="160"/>
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurgj&layout=compact&theme=dark&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurgj&layout=compact&theme=default&hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurgj&layout=compact&theme=default&hide_border=true" alt="Top languages" height="160"/>
-  </picture>
+<p align="left">
+<a href="https://github.com/mayurgj" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="mayurgj github" height="30" width="40" /></a>
 </p>

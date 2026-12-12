@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently building **algo-trading bots (Kite Connect & OpenAlgo), FastAPI microservices, and Tally → Supabase reporting**
+- 🔭 Currently building **FastAPI microservices and Tally → Supabase reporting**
 - 🌱 Currently learning **domain-based business analysis and self-hosting (Docker homeserver)**
 - 👯 Looking to collaborate on **[Tally Database Loader](https://github.com/dhananjay1405/tally-database-loader)**
 - 💬 Ask me about **SQL, workflow automation, and data management**

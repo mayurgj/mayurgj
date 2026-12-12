@@ -10,8 +10,8 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently **vibecoding a Next.js internal tooling & reporting CRM**
-- 🌱 Currently learning **domain-based business analysis**
+- 🔭 Currently building **algo-trading bots (Kite Connect & OpenAlgo), FastAPI microservices, and Tally → Supabase reporting**
+- 🌱 Currently learning **domain-based business analysis and self-hosting (Docker homeserver)**
 - 👯 Looking to collaborate on **[Tally Database Loader](https://github.com/dhananjay1405/tally-database-loader)**
 - 💬 Ask me about **SQL, workflow automation, and data management**
 - 📫 Reach me at **mayurgj1978@gmail.com**
